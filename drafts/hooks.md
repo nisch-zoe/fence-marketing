@@ -39,3 +39,17 @@
 28. "Day [X] of building a privacy-first app in the land of data-hungry fintechs."
 29. "SwiftUI + local storage + Apple Shortcuts = the most private Fence possible."
 30. "My app's server cost? ₹0. Because there is no server."
+
+## Share to Fence Hooks
+31. "Forward a message, expense logged. That's it."
+32. "Most expense apps: manual typing or full automation. We added the middle way."
+33. "Shortcuts is powerful. It's also intimidating. Share to Fence is not."
+34. "Same parsing engine. Same privacy. Zero setup."
+35. "Your bank sends the SMS. You share it. The app parses it locally. No cloud."
+36. "The automation without the automation."
+37. "One tap to share. One tap to track."
+
+## Local Parsing Hooks
+38. "The parsing happens on your phone. Not in a server. Not in a cloud. On your device."
+39. "Local parsing is the moat. Your data never leaves your device."
+40. "Every other app sends your messages somewhere. We parse them where they land."

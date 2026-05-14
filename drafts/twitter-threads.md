@@ -123,3 +123,41 @@ Dropping soon. If you want early access, reply or DM.
 No waitlist form, no email capture. Just a conversation.
 
 (See what I did there? Even the waitlist is privacy-first 😄)
+
+---
+
+### Thread 3: "The Share-to-Track Method"
+
+**Tweet 1:**
+Most expense apps make you choose between manual logging and full automation.
+
+There's a middle way.
+
+**Tweet 2:**
+Apple Shortcuts is powerful. You can automate everything — bank SMS, UPI notifications, the works.
+
+But let's be honest: most people find it intimidating. The setup. The permissions. The "what if I break something?"
+
+There had to be a simpler path.
+
+**Tweet 3:**
+Here's the insight: your bank SMS already has everything the app needs.
+
+Amount. Merchant. Date. It's all there in plain text.
+
+You don't need complex automation. You just need to get that message into the app.
+
+**Tweet 4:**
+Share to Fence: forward the SMS from your bank to the app via the iOS share sheet.
+
+The app parses it locally — same engine as full Shortcuts automation — and logs the expense.
+
+No setup. No rules to configure. Just share and track.
+
+**Tweet 5:**
+Same parsing. Same privacy. Zero setup.
+
+If you've been putting off expense tracking because automation felt like too much, this is the on-ramp.
+
+**Tweet 6:**
+Try it. Forward one bank SMS to Fence and watch it just work.

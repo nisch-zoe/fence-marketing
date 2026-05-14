@@ -55,3 +55,16 @@ Bank statements are useless — "UPI/CR/12345678" tells me nothing. Each payment
 Started using a simple Fence that just shows my "Safe to Spend" — income minus bills minus what I've already spent. It runs entirely on my phone, no sign-up, no linking bank accounts. Changed my relationship with money completely.
 
 Curious — how do you all track spending across multiple UPI apps?
+
+---
+
+### Draft 4: r/iphone
+**Title:** Found a way to track expenses from bank SMS without any app reading my messages
+
+I've always been wary of expense apps that want access to my SMS or bank feeds. Feels like handing over my entire financial life to a third party.
+
+Found something different: an app that parses bank SMS only when I explicitly share them. I get a transaction notification, tap Share, send it to the app — and it logs the expense. All parsing happens on-device. Nothing goes to a server. The app never reads my messages unless I choose to forward one.
+
+It's the same local parsing engine they use for full Shortcuts automation, but with zero setup. Just the share sheet.
+
+How do you all handle expense tracking on iPhone? Manual entry, automation, or something else?
