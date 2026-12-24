@@ -51,7 +51,7 @@ Collect early-access email signups.
 
 ## 2) Page Map (copy-locked + layout behavior)
 
-> **Copy lock rule:** Use the exact copy below from `copy-bank.md` Section 2. Do not rewrite or “improve” phrasing.
+> **Copy lock rule:** Use the exact copy below from [`copy-bank.md`](copy-bank.md) Section 2. Do not rewrite or “improve” phrasing.
 
 ### 2.1 Global page shell
 - Structure: single-page scroll

@@ -7,7 +7,7 @@ nav_order: 2
 # Copy Bank — Fence
 
 > All approved copy lives here. Source of truth for landing page, App Store, social, email.
-> Voice guide: marketing/brand-narrative.md
+> Voice guide: [brand-narrative.md](brand-narrative.md)
 > Last Updated: 2026-02-13
 
 ---
@@ -311,7 +311,7 @@ P.S. If something breaks, reply to this email. I read everything.
 
 - **App name TBD** — replace all [App Name] placeholders when finalized
 - **[Name]** — use Nisch or whatever founder name is preferred
-- All copy follows the brand-narrative.md voice guide
+- All copy follows the [brand-narrative.md](brand-narrative.md) voice guide
 - Shortcuts mentioned as a feature detail, not the headline — privacy leads
 - Every piece passes the "would a 28-year-old Indian dev screenshot this?" test
 - Copy is written for readability: short sentences, white space, punchy paragraphs

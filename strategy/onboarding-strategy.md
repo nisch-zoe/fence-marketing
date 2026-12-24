@@ -500,7 +500,7 @@ All local data is gone. The Shortcut and Automation still exist on their phone. 
 | "You've logged 3 expenses by hand." | "You're missing out on automatic tracking!" |
 | "Want a heads-up when you're close?" | "Enable notifications for the best experience." |
 
-**Rules from brand-narrative.md, applied to onboarding:**
+**Rules from [brand-narrative.md](../copywriting/brand-narrative.md), applied to onboarding:**
 
 1. **Confident, not aggressive.** Every screen knows what it wants. No "maybe you'd like to..." hedging.
 2. **Warm, not corporate.** "Let's watch it work" not "Verify your automation configuration."
