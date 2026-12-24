@@ -1,3 +1,9 @@
+---
+title: Brand Narrative
+parent: Copywriting
+nav_order: 1
+---
+
 # Brand Narrative & Messaging Guide
 
 > The source of truth for all copy, marketing, and communication.

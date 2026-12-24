@@ -1,3 +1,9 @@
+---
+title: Name Research — Arth
+parent: Research
+nav_order: 2
+---
+
 # Name Research: "Arth" for iOS Fence
 
 ## Verdict: 🛑 DO NOT USE

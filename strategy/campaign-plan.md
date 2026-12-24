@@ -1,3 +1,9 @@
+---
+title: Campaign Plan
+parent: Strategy
+nav_order: 1
+---
+
 # Fence Marketing Campaign
 > Started: 2026-02-13
 > Target Launch: ~2026-02-27 (2 weeks)

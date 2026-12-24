@@ -1,3 +1,9 @@
+---
+title: Name Research — Private
+parent: Research
+nav_order: 4
+---
+
 # Name Research: "Private" (iOS Fence)
 
 **Status:** Research Complete  

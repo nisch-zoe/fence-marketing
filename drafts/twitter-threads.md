@@ -1,3 +1,9 @@
+---
+title: Twitter/X Threads
+parent: Drafts
+nav_order: 3
+---
+
 # Twitter/X Threads — Fence Marketing
 
 ## Template: Build-in-Public Thread

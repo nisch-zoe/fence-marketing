@@ -1,3 +1,9 @@
+---
+title: Reddit Posts
+parent: Drafts
+nav_order: 2
+---
+
 # Reddit Posts — Fence Marketing
 
 ## Template: "Before → Discovery → After"

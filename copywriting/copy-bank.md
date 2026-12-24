@@ -1,3 +1,9 @@
+---
+title: Copy Bank
+parent: Copywriting
+nav_order: 2
+---
+
 # Copy Bank — Fence
 
 > All approved copy lives here. Source of truth for landing page, App Store, social, email.

@@ -1,3 +1,9 @@
+---
+title: Competitive Analysis
+parent: Research
+nav_order: 1
+---
+
 # Competitive Analysis: Fences (Indian iOS Market)
 
 **Date:** 2026-02-13  

@@ -1,3 +1,9 @@
+---
+title: Hooks & Angles
+parent: Drafts
+nav_order: 1
+---
+
 # Hooks & Angles — Fence Marketing
 
 ## Conflict Hooks (proven format)

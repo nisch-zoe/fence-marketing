@@ -1,0 +1,26 @@
+title: Fence Marketing
+description: Marketing artifacts, copywriting, research, and strategy for Fence.
+remote_theme: just-the-docs/just-the-docs
+
+url: "https://nisch-zoe.github.io"
+baseurl: "/fence-marketing"
+
+plugins:
+  - jekyll-remote-theme
+
+search_enabled: true
+heading_anchors: true
+
+# Automatically apply the Just the Docs layout to all pages so new files only
+# need `title` (and `parent`) in their YAML front matter.
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+
+# Keep the GitHub repository README separate from the docs home page (index.md)
+exclude:
+  - README.md
+  - .DS_Store

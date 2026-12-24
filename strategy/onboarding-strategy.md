@@ -1,3 +1,9 @@
+---
+title: Onboarding Strategy
+parent: Strategy
+nav_order: 2
+---
+
 # Onboarding Strategy — Fence
 
 > The most important 3 minutes in the app's life.

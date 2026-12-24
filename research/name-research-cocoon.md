@@ -1,3 +1,9 @@
+---
+title: Name Research — Cocoon
+parent: Research
+nav_order: 3
+---
+
 # Name Research: "Cocoon" for iOS Fence
 
 ## 1. Verdict: 🛑 High Risk / Not Recommended

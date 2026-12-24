@@ -1,3 +1,9 @@
+---
+title: Landing Page Spec
+parent: Copywriting
+nav_order: 3
+---
+
 # Landing Page Specification — Privacy-First iOS Fence
 
 Last updated: 2026-02-13  
