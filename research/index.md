@@ -6,4 +6,4 @@ has_children: true
 
 # Research
 
-Competitive analysis and naming research documents.
+Competitive analysis for Fence.

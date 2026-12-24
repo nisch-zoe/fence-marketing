@@ -1,7 +1,7 @@
 ---
 title: Name Research — Arth
-parent: Research
-nav_order: 2
+parent: Archive
+nav_order: 1
 ---
 
 # Name Research: "Arth" for iOS Fence

@@ -70,7 +70,7 @@ Collect early-access email signups.
 ### 2.2 Section 01 — Nav
 
 #### Copy
-- Left: `Fenced` (text logo placeholder)
+- Left: `Fence` (text logo)
 - Right CTA button: `Get Early Access`
 
 #### Layout
@@ -228,7 +228,7 @@ One developer. One mission. Your money stays yours.
 ### 2.9 Section 08 — Footer
 
 #### Copy
-- Left: `© 2026 Fenced`
+- Left: `© 2026 Fence`
 - Right links:
   - `Privacy Policy (Coming Soon)`
   - `Twitter/X: @[handle]`
@@ -501,14 +501,13 @@ Subtle, premium, low-distraction motion only.
 
 ## 10) Content Placeholders to Fill Before Launch
 
-1. `Fenced` (nav, footer, metadata)
-2. Founder name (if added in credibility/footer/legal)
-3. Twitter/X handle placeholder (`@[handle]`)
-4. Privacy policy URL (currently “Coming Soon”)
-5. Final form endpoint URL (Formspree project)
-6. Optional icon/logo asset (text-only is acceptable for v1)
-7. Optional simple phone-lock illustration (SVG)
-8. Year token for footer
+1. Founder name (if added in credibility/footer/legal)
+2. Twitter/X handle placeholder (`@[handle]`)
+3. Privacy policy URL (currently “Coming Soon”)
+4. Final form endpoint URL (Formspree project)
+5. Optional icon/logo asset (text-only is acceptable for v1)
+6. Optional simple phone-lock illustration (SVG)
+7. Year token for footer
 
 ---
 

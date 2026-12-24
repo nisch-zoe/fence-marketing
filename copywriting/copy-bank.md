@@ -115,7 +115,7 @@ One developer. One mission. Your money stays yours.
 ## 3. App Store Copy
 
 ### Title
-[App Name] — Fence
+Fence
 
 ### Subtitle (30 chars)
 Private. Local. Beautiful.
@@ -131,7 +131,7 @@ That story should stay on your phone.
 
 **No servers. No sign-ups. No data leaves your device.**
 
-[App Name] is an Fence built entirely around one idea: your money is nobody's business but yours. Everything runs on your iPhone. There's no cloud to sync with, no account to create, no analytics watching what you buy.
+Fence is built entirely around one idea: your money is nobody's business but yours. Everything runs on your iPhone. There's no cloud to sync with, no account to create, no analytics watching what you buy.
 
 **SAFE TO SPEND**
 Your bank balance lies. It doesn't account for rent, EMIs, or that Hotstar subscription renewing on Thursday. Safe to Spend shows you what you can actually spend today. The number you check before Swiggy, not after.
@@ -257,7 +257,7 @@ Something that bothered me: most "free" Fences in India make money by selling yo
 
 Hey —
 
-Thanks for signing up for early access to [App Name].
+Thanks for signing up for early access to Fence.
 
 Quick version: we're building an Fence that keeps everything on your iPhone. No servers. No sign-ups. No data collection. Your spending is your business.
 
@@ -270,7 +270,7 @@ In the meantime, here's what we're building:
 
 Thanks for caring about where your data lives. We do too.
 
-— [Name], [App Name]
+— [Name], Fence
 
 P.S. Yes, we see the irony of collecting emails for a privacy app. This is genuinely the only data point we'll ever have on you. And you can unsubscribe with one click.
 
@@ -284,7 +284,7 @@ P.S. Yes, we see the irony of collecting emails for a privacy app. This is genui
 
 Hey —
 
-[App Name] is live on the App Store.
+Fence is live on the App Store.
 
 Everything we promised: your spending data stays on your iPhone. No servers. No accounts. No data collection. Just an Fence that does its job and respects your privacy.
 
@@ -301,7 +301,7 @@ The first week is free. After that, it's ₹100/month to keep the app running wi
 
 Thanks for believing in this before it existed.
 
-— [Name], [App Name]
+— [Name], Fence
 
 P.S. If something breaks, reply to this email. I read everything.
 
@@ -309,7 +309,6 @@ P.S. If something breaks, reply to this email. I read everything.
 
 ## Notes for Implementation
 
-- **App name TBD** — replace all [App Name] placeholders when finalized
 - **[Name]** — use Nisch or whatever founder name is preferred
 - All copy follows the [brand-narrative.md](brand-narrative.md) voice guide
 - Shortcuts mentioned as a feature detail, not the headline — privacy leads

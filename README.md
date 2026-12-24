@@ -11,8 +11,9 @@ Docs are configured with [Just the Docs](https://just-the-docs.com/) for GitHub 
 
 - `strategy/` — Campaign plans and onboarding strategy.
 - `copywriting/` — Core messaging and long-form copy assets (brand narrative, copy bank, landing page spec).
-- `research/` — Competitive analysis and naming research documents.
+- `research/` — Competitive analysis.
 - `drafts/` — Working drafts, hooks, and social media templates.
+- `archive/` — Superseded documents kept for historical reference (e.g., early naming research).
 
 ## Adding a new document
 

@@ -1,7 +1,7 @@
 ---
 title: Name Research — Cocoon
-parent: Research
-nav_order: 3
+parent: Archive
+nav_order: 2
 ---
 
 # Name Research: "Cocoon" for iOS Fence

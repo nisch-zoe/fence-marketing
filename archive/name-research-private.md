@@ -1,7 +1,7 @@
 ---
 title: Name Research — Private
-parent: Research
-nav_order: 4
+parent: Archive
+nav_order: 3
 ---
 
 # Name Research: "Private" (iOS Fence)

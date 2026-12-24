@@ -61,7 +61,6 @@ nav_order: 1
 **Theme: "Something's Coming"**
 
 - [ ] **Brand Identity**
-  - Finalize app name
   - Create App Store listing copy (draft)
   - Design 3-5 key screenshots for marketing
   - Write one-liner pitch: "Your money. Your phone. Nobody else."
