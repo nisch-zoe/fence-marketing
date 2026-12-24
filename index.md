@@ -9,15 +9,9 @@ Welcome to the documentation hub for Fence marketing artifacts — strategy, cop
 
 Use the sidebar to browse sections or the search bar above to find any document.
 
-## Adding a new doc
+## Sections
 
-Create a `.md` file inside any folder and add YAML front matter at the top:
-
-```yaml
----
-title: Your Page Title
-parent: Strategy # or Copywriting, Research, Drafts
----
-```
-
-It will automatically appear in the collapsible sidebar and on its parent section's page — no manual link updates needed.
+- **[Strategy](strategy/)** — Campaign plans and onboarding strategy for Fence.
+- **[Copywriting](copywriting/)** — Core messaging, brand voice, approved copy, and landing page specifications.
+- **[Research](research/)** — Competitive analysis and naming research documents.
+- **[Drafts](drafts/)** — Working drafts, hooks, and social media templates.
